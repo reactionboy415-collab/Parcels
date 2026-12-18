@@ -2,6 +2,7 @@ name: parcels_binder
 channels:
   - conda-forge
 dependencies:
-  - parcels
+  - python >=3.11
+  - parcels >=4.0
   - pooch
   - cartopy
